@@ -1,0 +1,25 @@
+{
+  "name": "ol-compact",
+  "version": "1.1.0",
+  "scripts": {
+    "start": "vite",
+    "build": "vite build",
+    "serve": "vite preview",
+    "build-ol": "webpack --config webpack.config.js",
+    "test": "web-test-runner \"tests/**/*.test.js\"",
+    "test:watch": "web-test-runner tests/**/*.test.js --node-resolve --watch"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "playwright": "^1.58.2",
+    "vite": "^6.3.5",
+    "webpack": "^5.99.9",
+    "webpack-cli": "^6.0.1"
+  },
+  "dependencies": {
+    "@turf/turf": "^7.3.2",
+    "ol": "7.5.2",
+    "ol-contextmenu": "^5.2.0",
+    "proj4": "^2.20.2"
+  }
+}
