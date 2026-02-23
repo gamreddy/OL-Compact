@@ -1,0 +1,6 @@
+node_modules
+dist
+.vs
+build/*
+tests/app.test.js-snapshots
+test-results
